@@ -1,4 +1,4 @@
-// Fastest Log Secret Redactor: Mask PII & Keys (Node 22, stdlib only).
+// Fastest Log Secret Redactor: Mask PII & Keys (Node 22, stdlib only, make.fun).
 //
 // Reads the one *.in file in /input (or $MAKEFUN_INPUT_DIR / $INPUT_DIR),
 // writes the sanitized text to /output/<id>.out (or $MAKEFUN_OUTPUT_DIR /
